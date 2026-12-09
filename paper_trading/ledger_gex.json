@@ -12,19 +12,6 @@
       "stop_loss": 135.38,
       "target_price": 114.0,
       "hold_days": 1
-    },
-    {
-      "symbol": "HOOD",
-      "direction": "SHORT",
-      "signal": "VOLATILITY_EXPANSION_BEAR",
-      "date": "2026-12-09",
-      "entry_time": "2026-12-09T13:32:18.036754+00:00",
-      "entry_price": 69.38,
-      "shares": 14.4134,
-      "size_usd": 1000.0,
-      "stop_loss": 71.73,
-      "target_price": 61.75,
-      "hold_days": 1
     }
   ],
   "closed": [
@@ -1791,6 +1778,24 @@
       "exit_reason": "EOD",
       "pnl_usd": -2.61,
       "pnl_pct": -0.26
+    },
+    {
+      "symbol": "HOOD",
+      "direction": "SHORT",
+      "signal": "VOLATILITY_EXPANSION_BEAR",
+      "date": "2026-12-09",
+      "entry_time": "2026-12-09T13:32:18.036754+00:00",
+      "entry_price": 69.38,
+      "shares": 14.4134,
+      "size_usd": 1000.0,
+      "stop_loss": 71.73,
+      "target_price": 61.75,
+      "hold_days": 1,
+      "exit_time": "2026-12-09T15:00:43.399208+00:00",
+      "exit_price": 72.925,
+      "exit_reason": "STOP",
+      "pnl_usd": -51.1,
+      "pnl_pct": -5.11
     }
   ],
   "scans": [
